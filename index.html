@@ -1,314 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scottish Fiscal Commission - Design System Showcase</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #fff;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        header {
-            padding: 30px 0 20px;
-            text-align: left;
-            border-bottom: 1px solid #eee;
-        }
-
-        h1 {
-            font-size: 2rem;
-            font-weight: 300;
-            margin-bottom: 5px;
-            color: #2c3e50;
-        }
-
-        .subtitle {
-            font-size: 1.1rem;
-            color: #7f8c8d;
-            font-weight: 300;
-        }
-
-        .section {
-            padding: 40px 0;
-            border-bottom: 1px solid #f5f5f5;
-        }
-
-        .section:last-child {
-            border-bottom: none;
-        }
-
-        .section-header {
-            text-align: left;
-            margin-bottom: 30px;
-        }
-
-        .section-title {
-            font-size: 1.5rem;
-            font-weight: 400;
-            margin-bottom: 5px;
-            color: #2c3e50;
-        }
-
-        .section-description {
-            font-size: 1.1rem;
-            color: #7f8c8d;
-            max-width: 600px;
-            margin: 0;
-            line-height: 1.8;
-        }
-
-        .grid {
-            display: grid;
-            gap: 30px;
-            margin-top: 20px;
-        }
-
-        .grid-2 {
-            grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
-        }
-
-        .grid-3 {
-            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
-        }
-
-        .work-item {
-            background: #fff;
-            border-radius: 8px;
-            overflow: hidden;
-            border: 1px solid #eee;
-        }
-
-        .work-item img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        .work-item-content {
-            padding: 15px;
-        }
-
-        .work-item-title {
-            font-size: 1.3rem;
-            font-weight: 500;
-            margin-bottom: 10px;
-            color: #2c3e50;
-        }
-
-        .work-item-description {
-            color: #7f8c8d;
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-
-        .highlight-section {
-            background: #fff;
-            color: #333;
-        }
-
-        .highlight-section .section-title,
-        .highlight-section .section-description {
-            color: #333;
-        }
-
-        .highlight-section .work-item {
-            background: #fff;
-        }
-
-        .external-link {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 8px 16px;
-            background: #3498db;
-            color: white;
-            text-decoration: none;
-            border-radius: 4px;
-            font-size: 0.9rem;
-            transition: background 0.3s ease;
-        }
-
-        .external-link:hover {
-            background: #2980b9;
-        }
-
-        .timeline {
-            text-align: left;
-            margin-top: 5px;
-        }
-
-        .timeline-badge {
-            display: inline-block;
-            color: #7f8c8d;
-            font-size: 0.9rem;
-            font-weight: 400;
-            font-style: italic;
-        }
-
-        .impact-note {
-            background: #f8f9fa;
-            padding: 10px 15px;
-            border-radius: 4px;
-            margin-top: 10px;
-            border-left: 3px solid #27ae60;
-            font-size: 0.9rem;
-        }
-
-        .impact-note strong {
-            color: #27ae60;
-        }
-
-        footer {
-            padding: 20px 0;
-            text-align: left;
-            background: #fff;
-            color: #7f8c8d;
-            font-size: 0.85rem;
-        }
-
-        @media (max-width: 768px) {
-            .grid-2, .grid-3 {
-                grid-template-columns: 1fr;
-            }
-            
-            .grid-3 {
-                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            }
-            
-            h1 {
-                font-size: 1.8rem;
-            }
-            
-            .section-title {
-                font-size: 1.3rem;
-            }
-            
-            .section {
-                padding: 30px 0;
-            }
-            
-            header {
-                padding: 20px 0 15px;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scottish Fiscal Commission Design System — Chi Vo</title>
+  <meta name="description" content="Web, infographic and social media design system for the Scottish Fiscal Commission, by Chi Vo.">
+  <link rel="icon" type="image/png" href="https://chilinhhovo.github.io/website-logo.png?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#1a1a1a; --muted:#888; --grey:#899; --hairline:#e8e8e8; --accent:#0000ff; --hover:#39FF14; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:0 1rem; background:#fff; color:var(--ink); font-family:"Inter Tight",sans-serif; }
+    a { color:var(--accent); text-decoration:none; transition:color .3s ease; }
+    a:hover { color:var(--hover); }
+    .shell { max-width:1200px; margin:0 auto; }
+    nav { padding-top:1.5rem; display:flex; flex-wrap:wrap; gap:.4rem 1rem; }
+    .hero { max-width:640px; margin:3.5rem 0 4rem; }
+    .eyebrow { margin:0 0 .5rem; color:var(--grey); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; }
+    h1 { margin:1rem 0 1.2rem; font-size:4rem; font-weight:800; letter-spacing:-.01em; line-height:1.05; }
+    .lede { margin:0; font-size:1.2rem; line-height:1.5; }
+    .facts { margin-top:1.2rem; color:var(--grey); font-size:.9rem; line-height:1.6; }
+    .facts p { margin:0; padding:.5rem 0; border-bottom:1px solid var(--hairline); }
+    .facts p:last-child { border-bottom:none; }
+    section { padding-top:1.5rem; margin-bottom:5rem; border-top:1px solid var(--hairline); }
+    .section-head { max-width:640px; margin-bottom:2rem; }
+    h2 { margin:0 0 .3rem; font-size:2rem; font-weight:600; }
+    .date { margin:0 0 .8rem; color:var(--grey); font-size:.9rem; }
+    .section-head p { margin:0 0 .6rem; line-height:1.5; }
+    .links { display:flex; flex-wrap:wrap; gap:.3rem 1.2rem; margin-top:.6rem; }
+    .pair { display:grid; grid-template-columns:1fr 1fr; gap:2rem; }
+    figure { margin:0; }
+    figure img { display:block; width:100%; height:auto; background:#eee; }
+    figcaption { margin-top:.6rem; color:var(--grey); font-size:.85rem; }
+    .stack { display:grid; gap:2rem; max-width:720px; }
+    footer { color:var(--muted); font-size:.95rem; padding:1rem 0 2rem; }
+    @media (max-width:700px) {
+      h1 { font-size:2.8rem; }
+      .pair { grid-template-columns:1fr; }
+    }
+  </style>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Scottish Fiscal Commission</h1>
-            <p class="subtitle">Design System & Infographics Showcase</p>
-        </div>
+  <div class="shell">
+    <nav aria-label="Primary">
+      <a href="https://chilinhhovo.github.io/">Portfolio</a>
+      <a href="https://chilinhhovo.github.io/mit/">MIT portfolio</a>
+      <a href="https://chilinhhovo.github.io/cv.html">CV</a>
+    </nav>
+
+    <header class="hero">
+      <p class="eyebrow">Scottish Fiscal Commission · Visual designer</p>
+      <h1>Scottish Fiscal Commission design system</h1>
+      <p class="lede">A set of templates for the web, charts and social media that makes Scotland’s economic and fiscal forecasts easier to read. I built it so the team could reuse it for every new publication. It is still in use today.</p>
+      <div class="facts">
+        <p>October 2021 – June 2022</p>
+      </div>
     </header>
 
-    <!-- Web Redesign 2022 Section -->
-    <section class="section highlight-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Web Accessibility Redesign</h2>
-                <div class="timeline">
-                    <span class="timeline-badge">Delivered 2022</span>
-                </div>
-            </div>
-            
-            <div class="work-item">
-                <img src="images/web2022.jpg" alt="2022 Web Redesign">
-                <div class="work-item-content">
-                    <a href="https://fiscalcommission.scot/publications/scotlands-economic-and-fiscal-forecasts-may-2022/" 
-                       class="external-link" target="_blank">View 2022 Publication →</a>
-                    <a href="https://fiscalcommission.scot/publications/scotlands-economic-and-fiscal-forecasts-may-2025/" 
-                       class="external-link" target="_blank" style="margin-left: 15px;">View 2025 Publication →</a>
-                    <div class="impact-note">
-                        <strong>Revamped website and launched infographics summary designsystem</strong> - Still used in all publications today and at every publication launch webpage. 
-                    </div>
-                </div>
-            </div>
+    <section aria-labelledby="web">
+      <div class="section-head">
+        <h2 id="web">Web accessibility redesign</h2>
+        <p class="date">Delivered 2022</p>
+        <p>A redesigned publication landing page with a row of headline infographics summarising each forecast. The same template has run at every launch since; the December 2024 page below follows the same layout.</p>
+        <div class="links">
+          <a href="https://fiscalcommission.scot/publications/scotlands-economic-and-fiscal-forecasts-may-2022/" target="_blank" rel="noopener noreferrer">May 2022 publication →</a>
+          <a href="https://fiscalcommission.scot/publications/scotlands-economic-and-fiscal-forecasts-may-2025/" target="_blank" rel="noopener noreferrer">May 2025 publication →</a>
         </div>
+      </div>
+      <div class="pair">
+        <figure><img src="images/web/web2022.jpg" alt="SFC publication page for May 2022 forecasts, with headline infographics for earnings, tax revenue and social security"><figcaption>May 2022: first launch</figcaption></figure>
+        <figure><img src="images/web/web2024.jpg" alt="SFC publication page for December 2024 forecasts using the same infographic layout" loading="lazy"><figcaption>December 2024: same system, two years on</figcaption></figure>
+      </div>
     </section>
 
-    <!-- Infographics System Section -->
-    <section class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Summary Infographics System</h2>
-                <div class="timeline">
-                    <span class="timeline-badge">Created 2022</span>
-                </div>
-            </div>
-            
-            <div class="grid grid-3">
-                <div class="work-item">
-                    <img src="images/infogrpahics1.jpg" alt="Economic Forecasts Infographic">
-                </div>
-                
-                <div class="work-item">
-                    <img src="images/infogrpahics2.jpg" alt="Fiscal Overview Infographic">
-                </div>
-                
-                <div class="work-item">
-                    <img src="images/infogrpahics3.jpg" alt="Tax Analysis Infographic">
-                </div>
-                
-                <div class="work-item">
-                    <img src="images/infogrpahics4.jpg" alt="Social Security Infographic">
-                </div>
-                
-                <div class="work-item">
-                    <img src="images/infogrpahics5.jpg" alt="Key Metrics Infographic">
-                </div>
-                
-                <div class="work-item">
-                    <img src="images/infogrpahics6.jpg" alt="Forecast Summary Infographic">
-                </div>
-            </div>
-            
-
-            
-            <div class="impact-note" style="margin-top: 15px;">
-                <strong>System still in use</strong> - Latest 2025 forecasts use the same infographic format
-            </div>
-        </div>
+    <section aria-labelledby="info">
+      <div class="section-head">
+        <h2 id="info">Summary infographics</h2>
+        <p class="date">Created 2022</p>
+        <p>A consistent panel format (chart on the left, plain-language takeaway on the right) for the fiscal overview, economy, tax and social security chapters. The 2025 forecasts still use it.</p>
+      </div>
+      <div class="stack">
+        <figure><img src="images/web/infogrpahics1.jpg" alt="Infographic: medium-term outlook for overall funding" loading="lazy"></figure>
+        <figure><img src="images/web/infogrpahics2.jpg" alt="Summary infographic panel" loading="lazy"></figure>
+        <figure><img src="images/web/infogrpahics3.jpg" alt="Summary infographic panel" loading="lazy"></figure>
+        <figure><img src="images/web/infogrpahics4.jpg" alt="Summary infographic panel" loading="lazy"></figure>
+        <figure><img src="images/web/infogrpahics5.jpg" alt="Summary infographic panel" loading="lazy"></figure>
+        <figure><img src="images/web/infogrpahics6.jpg" alt="Summary infographic panel" loading="lazy"></figure>
+      </div>
     </section>
 
-    <!-- Social Media Templates Section -->
-    <section class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Social Media Design System</h2>
-                <div class="timeline">
-                    <span class="timeline-badge">Built 2021-2022</span>
-                </div>
-            </div>
-            
-            <div class="work-item">
-                <img src="images/socialmedia.jpg" alt="Social Media Templates">
-                <div class="work-item-content">
-                    <div class="impact-note">
-                        <strong>Still in use today</strong> - Templates continue as foundation for all SFC social media
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section aria-labelledby="social">
+      <div class="section-head">
+        <h2 id="social">Social media templates</h2>
+        <p class="date">Built 2021–2022</p>
+        <p>Templates that carry the same colours and chart style onto social channels. They remain the foundation for SFC’s social posts.</p>
+      </div>
+      <figure><img src="images/web/socialmedia.jpg" alt="Grid of SFC social media templates" loading="lazy"></figure>
     </section>
 
-    <footer>
-        <div class="container">
-            <p>October 2021 - June 2022</p>
-        </div>
-    </footer>
+    <footer>Chi Vo</footer>
+  </div>
 </body>
 </html>
